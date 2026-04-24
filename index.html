@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Motors — Veículos de Alto Padrão</title>
+  <meta name="description" content="Concessionária de veículos de luxo. Ferrari, Porsche, Lamborghini, Mercedes-AMG, Bentley. Experiência exclusiva em automóveis de alto desempenho.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">⬥</span>
+        <span class="logo-text">ELITE<span class="logo-accent">MOTORS</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#showroom">Showroom</a>
+        <a href="#colecao">Coleção</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <a href="#contato" class="nav-cta">Agendar Visita</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Lamborghini Aventador" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag animate-fade">EXPERIÊNCIA EXCLUSIVA EM AUTOMÓVEIS</p>
+      <h1 class="hero-title animate-fade delay-1">
+        Onde a <span class="text-gold">Excelência</span><br>Encontra a Estrada
+      </h1>
+      <p class="hero-desc animate-fade delay-2">Curadoria dos veículos mais exclusivos do mundo. Performance, design e sofisticação em cada detalhe.</p>
+      <div class="hero-actions animate-fade delay-3">
+        <a href="#colecao" class="btn btn-primary">Explorar Coleção</a>
+        <a href="#experiencia" class="btn btn-outline">Nossa História</a>
+      </div>
+      <div class="hero-stats animate-fade delay-4">
+        <div class="stat"><span class="stat-number" data-target="150">0</span><span class="stat-label">Veículos Exclusivos</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-number" data-target="12">0</span><span class="stat-label">Anos de Mercado</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-number" data-target="98">0</span><span class="stat-label">% Satisfação</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator animate-fade delay-4">
+      <div class="scroll-line"></div>
+      <span>Role para explorar</span>
+    </div>
+  </section>
+
+  <!-- Showroom -->
+  <section id="showroom">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">SHOWROOM</p>
+        <h2 class="section-title">Destaques da <span class="text-gold">Semana</span></h2>
+        <p class="section-desc">Selecionamos os veículos mais desejados para uma experiência única de compra.</p>
+      </div>
+      <div class="showroom-grid">
+        <!-- Card 1 -->
+        <div class="car-card featured">
+          <div class="card-badge">DESTAQUE</div>
+          <div class="card-image">
+            <img src="images/ferrari.png" alt="Ferrari F8 Tributo" loading="lazy">
+            <div class="card-overlay">
+              <a href="#contato" class="btn btn-primary btn-sm">Agendar Test Drive</a>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="card-header">
+              <div>
+                <h3 class="card-name">Ferrari F8 Tributo</h3>
+                <p class="card-specs">3.9 V8 Biturbo • 720cv • 0-100 em 2.9s</p>
+              </div>
+              <div class="card-year">2024</div>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-label">A partir de</span>
+                <span class="price-value">R$ 4.890.000</span>
+              </div>
+              <div class="card-km">2.100 km</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="car-card">
+          <div class="card-badge new">NOVO</div>
+          <div class="card-image">
+            <img src="images/porsche.png" alt="Porsche 911 GT3 RS" loading="lazy">
+            <div class="card-overlay">
+              <a href="#contato" class="btn btn-primary btn-sm">Agendar Test Drive</a>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="card-header">
+              <div>
+                <h3 class="card-name">Porsche 911 GT3 RS</h3>
+                <p class="card-specs">4.0 Flat-6 • 525cv • 0-100 em 3.2s</p>
+              </div>
+              <div class="card-year">2025</div>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-label">A partir de</span>
+                <span class="price-value">R$ 3.250.000</span>
+              </div>
+              <div class="card-km">0 km</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="car-card">
+          <div class="card-image">
+            <img src="images/mercedes.png" alt="Mercedes-AMG GT" loading="lazy">
+            <div class="card-overlay">
+              <a href="#contato" class="btn btn-primary btn-sm">Agendar Test Drive</a>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="card-header">
+              <div>
+                <h3 class="card-name">Mercedes-AMG GT Black</h3>
+                <p class="card-specs">4.0 V8 Biturbo • 730cv • 0-100 em 3.2s</p>
+              </div>
+              <div class="card-year">2024</div>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-label">A partir de</span>
+                <span class="price-value">R$ 3.780.000</span>
+              </div>
+              <div class="card-km">5.400 km</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="car-card">
+          <div class="card-image">
+            <img src="images/bentley.png" alt="Bentley Continental GT" loading="lazy">
+            <div class="card-overlay">
+              <a href="#contato" class="btn btn-primary btn-sm">Agendar Test Drive</a>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="card-header">
+              <div>
+                <h3 class="card-name">Bentley Continental GT</h3>
+                <p class="card-specs">6.0 W12 • 659cv • 0-100 em 3.6s</p>
+              </div>
+              <div class="card-year">2024</div>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-label">A partir de</span>
+                <span class="price-value">R$ 2.950.000</span>
+              </div>
+              <div class="card-km">8.200 km</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection Banner -->
+  <section id="colecao">
+    <div class="collection-banner">
+      <img src="images/showroom.png" alt="Showroom Elite Motors" loading="lazy">
+      <div class="collection-overlay"></div>
+      <div class="collection-content">
+        <p class="section-tag">COLEÇÃO COMPLETA</p>
+        <h2 class="section-title white">Mais de <span class="text-gold">150 veículos</span> disponíveis</h2>
+        <p class="collection-desc">De superesportivos a sedãs de ultra-luxo. Cada veículo passa por uma inspeção de 200 pontos antes de entrar na nossa coleção.</p>
+        <div class="collection-brands">
+          <span>Ferrari</span><span>•</span>
+          <span>Porsche</span><span>•</span>
+          <span>Lamborghini</span><span>•</span>
+          <span>McLaren</span><span>•</span>
+          <span>Bentley</span><span>•</span>
+          <span>Rolls-Royce</span><span>•</span>
+          <span>Mercedes-AMG</span><span>•</span>
+          <span>Aston Martin</span>
+        </div>
+        <a href="#contato" class="btn btn-primary btn-lg">Ver Coleção Completa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experiencia">
+    <div class="container">
+      <div class="experience-grid">
+        <div class="experience-text">
+          <p class="section-tag">POR QUE NÓS</p>
+          <h2 class="section-title">Uma experiência <span class="text-gold">incomparável</span></h2>
+          <p class="experience-desc">Não vendemos apenas automóveis. Entregamos uma experiência completa, do primeiro contato à manutenção contínua do seu veículo.</p>
+          <div class="features-list">
+            <div class="feature">
+              <div class="feature-icon">🛡️</div>
+              <div>
+                <h4>Garantia Estendida</h4>
+                <p>Até 3 anos de garantia total com cobertura premium em todo o território nacional.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🏎️</div>
+              <div>
+                <h4>Test Drive Exclusivo</h4>
+                <p>Agende um test drive privativo em pista ou rodovia. A experiência que você merece.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">✈️</div>
+              <div>
+                <h4>Entrega Nacional</h4>
+                <p>Levamos seu veículo até você em qualquer lugar do Brasil, com transporte especializado.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">💎</div>
+              <div>
+                <h4>Concierge Pessoal</h4>
+                <p>Um consultor dedicado exclusivamente a você durante todo o processo de aquisição.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="experience-images">
+          <div class="exp-img-main">
+            <img src="images/showroom.png" alt="Showroom interior" loading="lazy">
+          </div>
+          <div class="exp-img-secondary">
+            <img src="images/ferrari.png" alt="Ferrari detalhes" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contato">
+    <div class="container">
+      <div class="cta-section">
+        <div class="cta-content">
+          <p class="section-tag">CONTATO</p>
+          <h2 class="section-title">Pronto para dirigir o <span class="text-gold">extraordinário</span>?</h2>
+          <p class="cta-desc">Preencha o formulário e nosso concierge entrará em contato em até 30 minutos.</p>
+        </div>
+        <form class="cta-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nome completo</label>
+              <input type="text" id="name" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">WhatsApp</label>
+              <input type="tel" id="phone" placeholder="(00) 00000-0000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="interest">Veículo de interesse</label>
+            <select id="interest" required>
+              <option value="">Selecione o veículo</option>
+              <option>Ferrari F8 Tributo — R$ 4.890.000</option>
+              <option>Porsche 911 GT3 RS — R$ 3.250.000</option>
+              <option>Mercedes-AMG GT Black — R$ 3.780.000</option>
+              <option>Bentley Continental GT — R$ 2.950.000</option>
+              <option>Outro veículo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem (opcional)</label>
+            <textarea id="message" rows="3" placeholder="Conte-nos mais sobre o que procura..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Solicitar Atendimento Exclusivo</button>
+          <p class="form-note">🔒 Seus dados estão protegidos. Respondemos em até 30 minutos.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">⬥</span>
+            <span class="logo-text">ELITE<span class="logo-accent">MOTORS</span></span>
+          </a>
+          <p>Curadoria dos veículos mais exclusivos do mundo desde 2014.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="#showroom">Showroom</a>
+          <a href="#colecao">Coleção</a>
+          <a href="#experiencia">Experiência</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <p>Av. Europa, 1200 — Jardins<br>São Paulo, SP</p>
+          <p>+55 (11) 99999-0000</p>
+          <p>contato@elitemotors.com.br</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Elite Motors. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
